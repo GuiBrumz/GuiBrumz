@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="900" height="592" viewBox="0 0 900 592">
+<style>text{font-family:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace;font-size:14px;white-space:pre}.l{opacity:0;animation:show .01s forwards}@keyframes show{to{opacity:1}}.c{animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}</style>
+<rect width="900" height="592" rx="10" fill="#0d1117" stroke="#30363d"/>
+<rect width="900" height="34" rx="10" fill="#161b22"/><rect y="24" width="900" height="10" fill="#161b22"/>
+<circle cx="20" cy="17" r="6" fill="#ff5f56"/><circle cx="40" cy="17" r="6" fill="#ffbd2e"/><circle cx="60" cy="17" r="6" fill="#27c93f"/>
+<text x="450.0" y="22" fill="#8b949e" text-anchor="middle" style="font-size:12px">isql — guibrumz.fdb</text>
+<clipPath id="c58"><rect x="0" y="42" height="22" width="0"><animate attributeName="width" from="0" to="900" begin="0.40s" dur="1.82s" fill="freeze" calcMode="discrete" values="24;32;40;49;57;66;74;83;91;100;108;116;125;133;142;150;159;167;176;184;193;201;209;218;226;235;243;252;260;269;277;285;294;302;311;319;328;336;345;353;362;370;378;387;395;404;412;421;429;438;446;454;463"/></rect></clipPath>
+<text x="24" y="58" fill="#7ee787" clip-path="url(#c58)">SQL&gt; CONNECT &#x27;github.com/GuiBrumz&#x27; USER &#x27;visitante&#x27;;</text>
+<text x="24" y="80" fill="#8b949e" class="l" style="animation-delay:2.47s">Database: guibrumz.fdb, Dialect 3 — conectado.</text>
+<clipPath id="c124"><rect x="0" y="108" height="22" width="0"><animate attributeName="width" from="0" to="900" begin="2.59s" dur="1.47s" fill="freeze" calcMode="discrete" values="24;32;40;49;57;66;74;83;91;100;108;116;125;133;142;150;159;167;176;184;193;201;209;218;226;235;243;252;260;269;277;285;294;302;311;319;328;336;345;353;362;370;378"/></rect></clipPath>
+<text x="24" y="124" fill="#7ee787" clip-path="url(#c124)">SQL&gt; SELECT nome, cargo, empresa FROM dev;</text>
+<text x="24" y="146" fill="#8b949e" class="l" style="animation-delay:4.31s">NOME                    CARGO                                 EMPRESA</text>
+<text x="24" y="168" fill="#8b949e" class="l" style="animation-delay:4.43s">======================  ====================================  ==============</text>
+<text x="24" y="190" fill="#e6edf3" class="l" style="animation-delay:4.55s">Guilherme Brum Batista  Auxiliar de Desenvolvimento de Sist.  RK Tecnologia</text>
+<clipPath id="c234"><rect x="0" y="218" height="22" width="0"><animate attributeName="width" from="0" to="900" begin="4.67s" dur="1.09s" fill="freeze" calcMode="discrete" values="24;32;40;49;57;66;74;83;91;100;108;116;125;133;142;150;159;167;176;184;193;201;209;218;226;235;243;252;260;269;277;285"/></rect></clipPath>
+<text x="24" y="234" fill="#7ee787" clip-path="url(#c234)">SQL&gt; SHOW TRIGGER TG_GUILHERME;</text>
+<text x="24" y="256" fill="#79c0ff" class="l" style="animation-delay:6.01s">CREATE TRIGGER TG_GUILHERME FOR PROBLEMAS</text>
+<text x="24" y="278" fill="#79c0ff" class="l" style="animation-delay:6.13s">BEFORE INSERT AS</text>
+<text x="24" y="300" fill="#79c0ff" class="l" style="animation-delay:6.25s">BEGIN</text>
+<text x="24" y="322" fill="#79c0ff" class="l" style="animation-delay:6.37s">  IF (NEW.STATUS = &#x27;ninguém sabe o porquê&#x27;) THEN</text>
+<text x="24" y="344" fill="#79c0ff" class="l" style="animation-delay:6.49s">    EXECUTE PROCEDURE GUILHERME_INVESTIGA(NEW.ID);  -- até achar a causa</text>
+<text x="24" y="366" fill="#79c0ff" class="l" style="animation-delay:6.61s">END</text>
+<clipPath id="c410"><rect x="0" y="394" height="22" width="0"><animate attributeName="width" from="0" to="900" begin="6.73s" dur="1.58s" fill="freeze" calcMode="discrete" values="24;32;40;49;57;66;74;83;91;100;108;116;125;133;142;150;159;167;176;184;193;201;209;218;226;235;243;252;260;269;277;285;294;302;311;319;328;336;345;353;362;370;378;387;395;404"/></rect></clipPath>
+<text x="24" y="410" fill="#7ee787" clip-path="url(#c410)">SQL&gt; SELECT curso, instituicao FROM formacao;</text>
+<text x="24" y="432" fill="#e6edf3" class="l" style="animation-delay:8.55s">Engenharia de Software    Universidade La Salle</text>
+<clipPath id="c476"><rect x="0" y="460" height="22" width="0"><animate attributeName="width" from="0" to="900" begin="8.67s" dur="1.30s" fill="freeze" calcMode="discrete" values="24;32;40;49;57;66;74;83;91;100;108;116;125;133;142;150;159;167;176;184;193;201;209;218;226;235;243;252;260;269;277;285;294;302;311;319;328;336"/></rect></clipPath>
+<text x="24" y="476" fill="#7ee787" clip-path="url(#c476)">SQL&gt; SELECT conquista FROM destaques;</text>
+<text x="24" y="498" fill="#f2cc60" class="l" style="animation-delay:10.21s">★ 1º lugar — Hackathon Tech+Saúde 2024 (Senac-RS · Unimed · Unitec-Unisinos)</text>
+<clipPath id="c542"><rect x="0" y="526" height="22" width="0"><animate attributeName="width" from="0" to="900" begin="10.33s" dur="1.37s" fill="freeze" calcMode="discrete" values="24;32;40;49;57;66;74;83;91;100;108;116;125;133;142;150;159;167;176;184;193;201;209;218;226;235;243;252;260;269;277;285;294;302;311;319;328;336;345;353"/></rect></clipPath>
+<text x="24" y="542" fill="#7ee787" clip-path="url(#c542)">SQL&gt; COMMIT; -- aberto a novas conexões</text>
+<rect x="24" y="548" width="9" height="17" fill="#7ee787" class="l" style="animation-delay:11.95s"><animate attributeName="fill-opacity" values="1;0;1" dur="1s" begin="11.95s" repeatCount="indefinite"/></rect>
+</svg>
